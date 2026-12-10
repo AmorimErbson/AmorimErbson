@@ -1,4 +1,4 @@
-<h1 align="center"><code>Hello, World!</code></h1>
+<p align="center"><img src="assets/hello-world.svg" alt="Hello, World! I'm Érbson Amorim"></p>
  
 ## <img src="assets/icon-dev.svg" height="28" align="absmiddle" alt=""> Érbson Amorim
  
