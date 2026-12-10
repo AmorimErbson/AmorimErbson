@@ -1,7 +1,5 @@
 <p align="center"><img src="assets/hello-world.svg" alt="Hello, World! I'm Érbson Amorim"></p>
  
-## <img src="assets/icon-dev.svg" height="28" align="absmiddle" alt=""> Érbson Amorim
- 
 Estudante de Sistemas de Informação na **FIAP** (São Paulo), com foco em **desenvolvimento back-end** e no uso de **IA na engenharia de software**. Trabalho com Comércio Exterior e aprendi Python por conta própria.
  
 <img src="assets/status-online.svg" height="18" align="absmiddle" alt=""> **Aberto a oportunidades de estágio em back-end, dados e IA.**
